@@ -272,11 +272,11 @@ while True:
     if choice == 1:
         add_student()
     elif choice == 2:
-        view_student()
-    elif choice == 3:
         add_subject()
-    elif choice == 4:
+    elif choice == 3:
         add_marks()
+    elif chouce == 4:
+        view_student()
     elif choice == 5:
         view_subject()
     elif choice == 6:
@@ -294,6 +294,8 @@ while True:
     elif choice == 12:
         search_student()
     elif choice == 13:
+        student_result_display()
+    elif choice == 14:
         exit()
     else:
         print("INVALID CHOICE!")
